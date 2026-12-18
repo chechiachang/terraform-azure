@@ -224,7 +224,7 @@ inputs = {
       }
       sku = {
         name     = "GlobalStandard"
-        capacity = 10000
+        capacity = 5000
       }
       dynamic_throttling_enabled = false
       rai_policy_name            = local.rai_policy_name
@@ -240,7 +240,7 @@ inputs = {
       }
       sku = {
         name     = "GlobalStandard"
-        capacity = 10000
+        capacity = 5000
       }
       dynamic_throttling_enabled = false
       rai_policy_name            = local.rai_policy_name
@@ -254,7 +254,7 @@ inputs = {
       }
       sku = {
         name     = "GlobalStandard"
-        capacity = 10000
+        capacity = 5000
       }
       dynamic_throttling_enabled = false
       rai_policy_name            = local.rai_policy_name
@@ -268,7 +268,7 @@ inputs = {
       }
       sku = {
         name     = "GlobalStandard"
-        capacity = 10000
+        capacity = 5000
       }
       dynamic_throttling_enabled = false
       rai_policy_name            = local.rai_policy_name
