@@ -28,20 +28,75 @@ inputs = {
   project_management_enabled = true
   projects                   = {}
 
-  # APAC inference routing; not guaranteed Japan-local inference.
-  # Start with 100,000 TPM per model; US stacks remain unchanged.
+  # Global routing does not guarantee Japan-local inference.
   cognitive_deployments = {
-    "gpt-6.3-astra" = {
-      name                   = "gpt-6.3-astra"
+    "gpt-6-astra" = {
+      name                   = "gpt-6-astra"
       version_upgrade_option = "NoAutoUpgrade"
       model = {
         format  = "OpenAI"
-        name    = "gpt-6.3-astra"
-        version = "2026-12-11"
+        name    = "gpt-6-astra"
+        version = "2026-09-03"
       }
       sku = {
-        name     = "DataZoneStandard"
-        capacity = 100
+        name     = "GlobalStandard"
+        capacity = 5000
+      }
+      rai_policy_name = local.rai_policy_name
+    }
+    "gpt-6-luna" = {
+      name                   = "gpt-6-luna"
+      version_upgrade_option = "NoAutoUpgrade"
+      model = {
+        format  = "OpenAI"
+        name    = "gpt-6-luna"
+        version = "2026-09-22"
+      }
+      sku = {
+        name     = "GlobalStandard"
+        capacity = 5000
+      }
+      rai_policy_name = local.rai_policy_name
+    }
+    "gpt-6-sol" = {
+      name                   = "gpt-6-sol"
+      version_upgrade_option = "NoAutoUpgrade"
+      model = {
+        format  = "OpenAI"
+        name    = "gpt-6-sol"
+        version = "2026-09-22"
+      }
+      sku = {
+        name     = "GlobalStandard"
+        capacity = 5000
+      }
+      rai_policy_name = local.rai_policy_name
+    }
+    "gpt-6.1-sol" = {
+      name                   = "gpt-6.1-sol"
+      version_upgrade_option = "NoAutoUpgrade"
+      model = {
+        format  = "OpenAI"
+        name    = "gpt-6.1-sol"
+        version = "2026-09-29"
+      }
+      sku = {
+        name     = "GlobalStandard"
+        capacity = 5000
+      }
+      rai_policy_name = local.rai_policy_name
+    }
+    "gpt-6.1-terra" = {
+      name                   = "gpt-6.1-terra"
+      version_upgrade_option = "NoAutoUpgrade"
+      model = {
+        format  = "OpenAI"
+        name    = "gpt-6.1-terra"
+        version = "2026-10-26"
+      }
+      sku = {
+        name     = "GlobalStandard"
+        capacity = 5000
       }
       rai_policy_name = local.rai_policy_name
     }
@@ -54,8 +109,8 @@ inputs = {
         version = "2026-11-17"
       }
       sku = {
-        name     = "DataZoneStandard"
-        capacity = 100
+        name     = "GlobalStandard"
+        capacity = 5000
       }
       rai_policy_name = local.rai_policy_name
     }
@@ -68,8 +123,22 @@ inputs = {
         version = "2026-11-17"
       }
       sku = {
-        name     = "DataZoneStandard"
-        capacity = 100
+        name     = "GlobalStandard"
+        capacity = 5000
+      }
+      rai_policy_name = local.rai_policy_name
+    }
+    "gpt-6.3-astra" = {
+      name                   = "gpt-6.3-astra"
+      version_upgrade_option = "NoAutoUpgrade"
+      model = {
+        format  = "OpenAI"
+        name    = "gpt-6.3-astra"
+        version = "2026-12-11"
+      }
+      sku = {
+        name     = "GlobalStandard"
+        capacity = 5000
       }
       rai_policy_name = local.rai_policy_name
     }
